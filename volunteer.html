@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Volunteer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="section">
+
+<h1>Volunteer Registration</h1>
+
+<br>
+
+<form id="volunteerForm">
+
+<input type="text" id="name" placeholder="Name" required>
+<br><br>
+
+<input type="email" id="email" placeholder="Email" required>
+<br><br>
+
+<input type="text" id="phone" placeholder="Phone Number" required>
+<br><br>
+
+<textarea placeholder="Message"></textarea>
+
+<br><br>
+
+<button class="btn">Register</button>
+
+</form>
+
+</section>
+
+<script>
+document.getElementById("volunteerForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Registration Successful!");
+});
+</script>
+
+</body>
+</html>
